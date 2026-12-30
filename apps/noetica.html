@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NOETICA — тренажёры памяти и внимания | Тихий Софт</title>
+<meta name="description" content="NOETICA — тренажёры памяти, внимания и мышления с наставником Калипсо. Бесплатная часть и полная версия PRO с разовой покупкой.">
+<style>
+  :root { --bg:#070812; --card:#11142a; --line:#23284a; --cyan:#29e6ff; --pink:#ff3ea5; --text:#e9ecff; --muted:#9aa2c7; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; line-height:1.55; }
+  .wrap { max-width:960px; margin:0 auto; padding:24px 18px 60px; }
+  header.studio { display:flex; align-items:center; gap:14px; padding:6px 0 22px; border-bottom:1px solid var(--line); }
+  header.studio img { width:56px; height:56px; border-radius:12px; }
+  header.studio .name { font-weight:700; font-size:17px; }
+  header.studio .sub { color:var(--muted); font-size:14px; }
+  .hero { display:flex; gap:28px; align-items:center; padding:34px 0 12px; flex-wrap:wrap; }
+  .hero img.app { width:150px; height:150px; border-radius:34px; box-shadow:0 0 40px rgba(41,230,255,.25); }
+  .hero h1 { margin:0 0 6px; font-size:44px; letter-spacing:.06em; }
+  .hero h1 span { color:var(--pink); }
+  .hero p.lead { margin:0; color:var(--muted); font-size:18px; max-width:520px; }
+  h2 { font-size:22px; margin:44px 0 14px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; }
+  .box h3 { margin:0 0 8px; font-size:18px; }
+  .box ul { margin:8px 0 0; padding-left:20px; color:var(--text); }
+  .box li { margin:4px 0; }
+  .muted { color:var(--muted); font-size:14px; }
+  .free { border-color:#2a5a6a; }
+  .pro { border-color:var(--pink); box-shadow:0 0 28px rgba(255,62,165,.15); }
+  .price { font-size:34px; font-weight:800; margin:10px 0 4px; }
+  .btn { display:inline-block; margin-top:14px; padding:14px 22px; border-radius:14px; background:linear-gradient(90deg,var(--cyan),var(--pink)); color:#070812; font-weight:800; text-decoration:none; }
+  .btn.disabled { opacity:.5; pointer-events:none; }
+  .games { columns:2; column-gap:28px; color:var(--text); padding:0; margin:0; list-style:none; }
+  @media (max-width:560px){ .games{ columns:1; } .hero h1{ font-size:36px; } }
+  .games li { break-inside:avoid; padding:4px 0; border-bottom:1px dashed var(--line); }
+  .seller { font-size:14px; color:var(--muted); }
+  .seller b { color:var(--text); }
+  .seller a { color:var(--cyan); }
+  footer { margin-top:50px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; display:flex; gap:18px; align-items:center; flex-wrap:wrap; }
+  footer img { width:40px; height:40px; border-radius:10px; }
+  .draft { margin-top:18px; padding:12px 14px; border:1px dashed #7a6a2a; border-radius:12px; color:#e8d089; font-size:14px; background:rgba(120,100,30,.12); }
+</style>
+</head>
+<body><p style="margin:0;padding:14px 22px;background:#09131f;border-bottom:1px solid #70e6ca22;font-family:Arial,sans-serif;font-size:14px"><a href="../index.html#prices" style="color:#70e6ca;text-decoration:none">← Все приложения и цены</a></p>
+<div class="wrap">
+
+  <header class="studio">
+    <img src="../assets/owl-180.png" alt="Логотип студии Тихий Софт">
+    <div>
+      <div class="name">Тихий Софт</div>
+      <div class="sub">Разработано студией «Тихий Софт» (QuietSoft)</div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <img class="app" src="../assets/kalipso.jpg" alt="Калипсо и сова на фоне моря" style="width:150px;height:200px;object-fit:cover;object-position:center 30%;border-radius:20px">
+    <div>
+      <h1>NOETICA<span>.</span></h1>
+      <p class="lead">Тренажёры памяти, внимания и мышления в неоновом интерфейсе. Наставник Калипсо подсказывает, что тренировать дальше.</p>
+    </div>
+  </section>
+
+  <h2>Что входит</h2>
+  <div class="grid">
+    <div class="box free">
+      <h3>Бесплатно</h3>
+      <p class="muted">Установка из RuStore, без подписки и без привязки карты.</p>
+      <ul>
+        <li>Пары памяти</li>
+        <li>Реакция</li>
+        <li>Таблица Шульте</li>
+        <li>Срез — общая проверка памяти, внимания, счёта, языков и скорости</li>
+        <li>Калипсо: голос, озвучка и шуточки</li>
+      </ul>
+    </div>
+    <div class="box pro">
+      <h3>PRO — полная версия</h3>
+      <p class="muted">Разовая покупка, без подписки. Все тренажёры и разделы.</p>
+      <div class="price">799 ₽</div>
+      <p class="muted">Разовый платёж. Оплата через Робокассу.</p>
+      <a class="btn disabled" href="#">Купить PRO</a>
+    </div>
+  </div>
+
+  <h2>Тренажёры PRO</h2>
+  <ul class="games">
+    <li>Судоку</li>
+    <li>Фланкер</li>
+    <li>Наоборот</li>
+    <li>Шахматы</li>
+    <li>Умножение</li>
+    <li>Сложение в уме</li>
+    <li>Кубики Корси</li>
+    <li>Тропы</li>
+    <li>Сортировка</li>
+    <li>Сходство</li>
+    <li>Латынь</li>
+    <li>Срез</li>
+    <li>N-назад</li>
+    <li>Двойной N-назад</li>
+    <li>Вращение</li>
+    <li>Поиск</li>
+    <li>Аналогии</li>
+    <li>2048</li>
+    <li>Анаграммы</li>
+    <li>Матрицы</li>
+    <li>Английский</li>
+    <li>Башня Ханоя</li>
+    <li>Стой / Иди</li>
+    <li>Лишнее</li>
+    <li>Наизнанку</li>
+    <li>Стих</li>
+    <li>Пары памяти</li>
+    <li>Реакция</li>
+    <li>Таблица Шульте</li>
+    <li>Калипсо — полный наставник</li>
+  </ul>
+
+  <h2>Документы и связь</h2>
+  <div class="seller">
+    <p><b>Связь:</b> quietsoft.studio@mail.ru</p>
+    <p><b>Документы:</b> <a href="../offer.html">оферта</a> · <a href="../privacy.html">политика конфиденциальности</a> · <a href="../returns.html">условия возврата</a></p>
+    <p><b>Скачать:</b> <a href="#">NOETICA в RuStore</a></p>
+  </div>
+
+
+  <footer>
+    <img src="../assets/owl-180.png" alt="">
+    <span>© Тихий Софт (QuietSoft). NOETICA — тренажёры для самостоятельных тренировок, не медицинское изделие и не лечение.</span>
+  </footer>
+
+</div>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a70afb153d6a3d14',t:'MTc5ODQwMjM1Mw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a70afb153d6a3d14',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
